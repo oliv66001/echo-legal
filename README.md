@@ -1,6 +1,6 @@
-# Echo
+# Yesterme
 
-Pages officielles de confidentialité et de suppression des données du jeu Echo, par Développement Solution.
+Pages officielles de confidentialité et de suppression des données du jeu Yesterme, par Développement Solution.
 
 - [Politique de confidentialité](https://oliv66001.github.io/echo-legal/privacy-policy.html)
 - [Suppression des données](https://oliv66001.github.io/echo-legal/data-deletion.html)
